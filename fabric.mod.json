@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "tiktokultimate",
+  "version": "0.1.0",
+  "name": "TikTok Ultimate Mod",
+  "description": "Autorski zestaw przedmiotow inspirowany pokazanym filmem. Wersja startowa: noze/karambity.",
+  "authors": [
+    "TikTok Ultimate Mod"
+  ],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "pl.tiktokultimate.TikTokUltimateMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.4",
+    "java": ">=21"
+  }
+}
